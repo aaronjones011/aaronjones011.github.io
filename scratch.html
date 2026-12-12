@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- From-scratch page: hand-written HTML/CSS only. No Bootstrap. -->
+  <title>Aaron's Movie Corner | Scratch Page</title>
+  <style>
+    /* Custom background color and custom font colors (set by me) */
+    body {
+      background-color: #1b1f3b;
+      color: #f2ead8;
+      font-family: Georgia, "Times New Roman", serif; /* font-family #1 */
+      margin: 0;
+      line-height: 1.6;
+    }
+    h1 {
+      font-family: "Trebuchet MS", Verdana, sans-serif; /* font-family #2 */
+      color: #ffd166;
+      text-align: center;
+      margin: 0.4em 0 0.1em;
+    }
+    h2 {
+      font-family: "Courier New", Courier, monospace; /* font-family #3 */
+      color: #8ecae6;
+      border-bottom: 2px dashed #8ecae6;
+      padding-bottom: 4px;
+    }
+    .tagline {
+      font-family: "Comic Sans MS", "Segoe Print", cursive; /* font-family #4 */
+      color: #ffb4a2;
+      text-align: center;
+      font-size: 1.15em;
+      margin-top: 0;
+    }
+    a { color: #ffd166; }
+    a:hover { color: #ffffff; background-color: #0062b8; } /* hover effect */
+
+    /* Menu */
+    .menu {
+      background-color: #002e5d;
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+    }
+    .menu a {
+      color: #ffffff;
+      text-decoration: none;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      font-weight: bold;
+      margin: 0 16px;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    .menu a:hover { background-color: #ffd166; color: #1b1f3b; } /* menu hover effect */
+
+    .wrap { max-width: 860px; margin: 0 auto; padding: 10px 22px 40px; }
+
+    /* Positioned div containing a styled span */
+    .callout {
+      position: relative;
+      left: 24px;
+      background-color: #2a2f5c;
+      border-left: 6px solid #ffd166;
+      padding: 14px 18px;
+      margin: 22px 0;
+      width: 88%;
+    }
+    .callout .highlight {
+      background-color: #ffd166;
+      color: #1b1f3b;
+      font-weight: bold;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    img.poster {
+      display: block;
+      margin: 16px auto;
+      width: 220px;
+      border: 4px solid #ffd166;
+      border-radius: 10px;
+    }
+    .caption { text-align: center; color: #c9c3e8; font-style: italic; }
+
+    /* Table with a border, formatted by me */
+    table {
+      border: 3px solid #ffd166;
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0;
+      background-color: #23264a;
+    }
+    th {
+      border: 2px solid #ffd166;
+      background-color: #002e5d;
+      color: #ffffff;
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+      padding: 10px;
+      text-align: left;
+    }
+    td {
+      border: 1px solid #8ecae6;
+      padding: 9px 10px;
+      color: #f2ead8;
+    }
+    tr:nth-child(even) td { background-color: #2a2f5c; }
+    tr:hover td { background-color: #3a3f78; } /* hover effect on table rows */
+
+    /* Form styling */
+    form {
+      background-color: #23264a;
+      border: 2px solid #8ecae6;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 16px 0;
+    }
+    label { display: block; margin: 10px 0 4px; color: #8ecae6; font-weight: bold; }
+    input[type="text"], select, textarea {
+      width: 96%;
+      padding: 9px;
+      border: 1px solid #8ecae6;
+      border-radius: 6px;
+      background-color: #ffffff;
+      color: #1b1f3b;
+      font-family: Georgia, serif;
+    }
+    input[type="submit"] {
+      margin-top: 14px;
+      background-color: #ffd166;
+      color: #1b1f3b;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 22px;
+      font-weight: bold;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover { background-color: #ffffff; }
+
+    .video-box { text-align: center; margin: 18px 0; }
+    iframe { max-width: 100%; border: 4px solid #8ecae6; border-radius: 10px; }
+    footer { text-align: center; color: #c9c3e8; padding: 20px; }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Menu -->
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="#favorites">My Favorites</a>
+    <a href="#ratings">Ratings Table</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#vote">Vote</a>
+  </nav>
+
+  <div class="wrap">
+    <h1>Aaron's Movie Corner</h1>
+    <p class="tagline">Hand-coded from scratch — no Bootstrap on this page!</p>
+
+    <p>Welcome to my from-scratch page! I built this page with plain HTML and CSS to practice what I learned in my web development walkthroughs. I love a good movie night, so this page is all about my favorite films. Jump straight to <a href="#vote">the vote form at the bottom</a>, or keep scrolling.</p>
+
+    <img class="poster" src="myphoto.jpg" alt="Aaron Jones — movie night host">
+    <p class="caption">Your host for movie night: Aaron Jones.</p>
+
+    <!-- Positioned div with a span inside it -->
+    <div class="callout">
+      <p style="margin:0;">Fun fact: my all-time favorite director is <span class="highlight">Christopher Nolan</span> — three of his films are in my top five below.</p>
+    </div>
+
+    <h2 id="favorites">My Favorite Movies, Ranked</h2>
+    <!-- Nested list: unordered list embedded in an ordered list -->
+    <ol>
+      <li>Inception (2010)
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Why I love it: a heist movie inside dreams inside dreams</li>
+        </ul>
+      </li>
+      <li>The Dark Knight (2008)
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Why I love it: the best superhero movie ever made</li>
+        </ul>
+      </li>
+      <li>Interstellar (2014)
+        <ul>
+          <li>Director: Christopher Nolan</li>
+          <li>Why I love it: space, time, and a story about family</li>
+        </ul>
+      </li>
+      <li>The Shawshank Redemption (1994)
+        <ul>
+          <li>Director: Frank Darabont</li>
+          <li>Why I love it: hope wins in the end</li>
+        </ul>
+      </li>
+      <li>Spider-Man: Into the Spider-Verse (2018)
+        <ul>
+          <li>Directors: Bob Persichetti, Peter Ramsey, Rodney Rothman</li>
+          <li>Why I love it: animation like a living comic book</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2 id="ratings">My Ratings</h2>
+    <!-- Bordered, self-formatted table -->
+    <table>
+      <tr><th>Movie</th><th>Year</th><th>Genre</th><th>My Rating</th></tr>
+      <tr><td>Inception</td><td>2010</td><td>Sci-Fi / Heist</td><td>10 / 10</td></tr>
+      <tr><td>The Dark Knight</td><td>2008</td><td>Action / Crime</td><td>10 / 10</td></tr>
+      <tr><td>Interstellar</td><td>2014</td><td>Sci-Fi / Drama</td><td>9.5 / 10</td></tr>
+      <tr><td>The Shawshank Redemption</td><td>1994</td><td>Drama</td><td>9.5 / 10</td></tr>
+      <tr><td>Into the Spider-Verse</td><td>2018</td><td>Animation / Action</td><td>9 / 10</td></tr>
+    </table>
+
+    <h2 id="trailer">Watch a Trailer</h2>
+    <p>Here is the official trailer for my number-one pick, Inception:</p>
+    <!-- Embedded YouTube video -->
+    <div class="video-box">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/YoHD9XEInc0" title="Inception — Official Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <h2 id="vote">Vote for Movie Night</h2>
+    <!-- Form -->
+    <form>
+      <label for="visitor-name">Your name:</label>
+      <input type="text" id="visitor-name" name="visitor-name" placeholder="Type your name">
+
+      <label for="movie-choice">Which movie should we watch?</label>
+      <select id="movie-choice" name="movie-choice">
+        <option>Inception</option>
+        <option>The Dark Knight</option>
+        <option>Interstellar</option>
+        <option>The Shawshank Redemption</option>
+        <option>Into the Spider-Verse</option>
+      </select>
+
+      <label for="snack">Best movie snack?</label>
+      <input type="text" id="snack" name="snack" placeholder="Popcorn, obviously...">
+
+      <label for="comments">Anything else?</label>
+      <textarea id="comments" name="comments" rows="3" placeholder="Tell me your favorite movie"></textarea>
+
+      <input type="submit" value="Cast My Vote">
+    </form>
+
+    <p><a href="#top">Back to the top of this page</a> · <a href="index.html">Back to my professional home page</a></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Aaron Jones · <a href="index.html">Home</a> · <a href="tableau.html">Tableau Dashboard</a></p>
+  </footer>
+
+</body>
+</html>

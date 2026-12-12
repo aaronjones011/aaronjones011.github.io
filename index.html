@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aaron Jones | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { --byu-navy: #002e5d; --byu-blue: #0062b8; }
+    body { font-family: "Segoe UI", Arial, sans-serif; color: #212529; }
+    .navbar { background-color: var(--byu-navy); }
+    .navbar-brand, .nav-link { color: #ffffff !important; }
+    .nav-link:hover { color: #cfe3f5 !important; text-decoration: underline; }
+    .hero { background: linear-gradient(135deg, var(--byu-navy), var(--byu-blue)); color: #fff; padding: 4.5rem 0 3.5rem; }
+    .hero img { width: 160px; height: 160px; object-fit: cover; border: 4px solid #fff; }
+    section { padding: 3rem 0; }
+    .section-title { color: var(--byu-navy); border-bottom: 3px solid var(--byu-blue); display: inline-block; padding-bottom: .35rem; margin-bottom: 1.5rem; }
+    .card { height: 100%; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+    .badge-skill { background-color: var(--byu-blue); margin: 0 .35rem .5rem 0; font-size: .95rem; padding: .5rem .75rem; }
+    footer { background-color: var(--byu-navy); color: #fff; padding: 1.5rem 0; }
+    footer a { color: #cfe3f5; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Aaron Jones</a>
+      <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resume">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="tableau.html">Tableau Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="scratch.html">Scratch Page</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-3 text-center mb-4 mb-md-0">
+          <img src="myphoto.jpg" alt="Aaron Jones" class="rounded-circle">
+        </div>
+        <div class="col-md-9">
+          <h1 class="display-5 fw-bold">Aaron Christopher Jones</h1>
+          <p class="lead mb-3">Student at Brigham Young University interested in information systems, data analysis, and web development.</p>
+          <a href="#resume" class="btn btn-light btn-lg me-2">View My Résumé</a>
+          <a href="tableau.html" class="btn btn-outline-light btn-lg">See My Tableau Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="fs-5">Welcome to my website! I am from Beaverton, Oregon, and I am a student at Brigham Young University (BYU) in Provo, Utah. I played varsity football at Westview High School and love working with kids. Through my Introduction to Information Systems coursework I have been learning how organizations use technology and data to solve problems — from spreadsheet modeling and statistics to data visualization with Tableau and building websites with HTML, CSS, and Bootstrap.</p>
+      <p class="fs-5">This site brings that work together: my résumé, a Tableau dashboard I built from real job-posting data, and a from-scratch web page I coded by hand. Thanks for stopping by.</p>
+    </div>
+  </section>
+
+  <!-- Résumé (HTML, not a PDF) -->
+  <section id="resume" class="bg-light">
+    <div class="container">
+      <h2 class="section-title">Résumé</h2>
+      <p class="fs-5">Aaron Jones · Beaverton, Oregon · Student at Brigham Young University</p>
+      <p>Hardworking and reliable, with experience working with kids in many different settings. Flexible enough to work any position, works well in a team as well as independently, follows instructions well, and brings enthusiasm to every job. On time and dependable.</p>
+
+      <h3 class="h4 mt-4">Education</h3>
+      <div class="card mb-3"><div class="card-body">
+        <h4 class="h5 card-title">Brigham Young University — Provo, Utah</h4>
+        <p class="card-text mb-1">Undergraduate student</p>
+        <p class="card-text text-muted mb-0">Relevant coursework: Introduction to Information Systems — spreadsheet modeling (Excel Solver), statistics, data visualization (Tableau), and web development (HTML, CSS, Bootstrap).</p>
+      </div></div>
+      <div class="card mb-3"><div class="card-body">
+        <h4 class="h5 card-title">Westview High School — Oregon</h4>
+        <p class="card-text mb-1">Class of 2022 · 3.8 GPA</p>
+        <p class="card-text text-muted mb-0">Varsity football player who earned 15 Division I offers to play at the next level; accepted into multiple Ivy League schools.</p>
+      </div></div>
+
+      <h3 class="h4 mt-4">Professional Experience</h3>
+      <div class="row g-4 mb-2">
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Crew Member — Defy Beaverton</h4>
+          <p class="card-text text-muted">April 2022 – Present</p>
+          <p class="card-text">Work with kids of all ages at the trampoline park, running courts, managing parties, and working in the café.</p>
+        </div></div></div>
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Mover — Smoove Movers, Beaverton, OR</h4>
+          <p class="card-text text-muted">September 2021 – January 2022</p>
+          <p class="card-text">Helped move people in and out of residences and drove moving trucks, sometimes across state lines and into different neighborhoods.</p>
+        </div></div></div>
+      </div>
+
+      <h3 class="h4 mt-4">Volunteer Work</h3>
+      <div class="card mb-3"><div class="card-body">
+        <ul class="mb-0">
+          <li>Participated in the Boy Scouts of America program for four years, completing multiple service projects.</li>
+          <li>Multiple service projects through church programs; served as secretary of the Priest quorum at church.</li>
+        </ul>
+      </div></div>
+
+      <h3 class="h4 mt-4">Course Projects</h3>
+      <div class="row g-4">
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Data Visualization Project — Tableau</h4>
+          <p class="card-text">Analyzed a dataset of 6,328 LinkedIn job postings and built interactive Tableau visualizations answering questions about job titles, locations, salaries, and hiring trends. See the <a href="tableau.html">dashboard page</a>.</p>
+        </div></div></div>
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Optimization Modeling — Excel Solver</h4>
+          <p class="card-text">Built Solver models to find profit-maximizing production plans under labor, material, and equipment constraints, and verified each optimum against its constraints.</p>
+        </div></div></div>
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Statistical Analysis — Excel</h4>
+          <p class="card-text">Ran ANOVA, t-tests, correlation, and multiple regression on workplace survey data to identify the strongest drivers of productivity and job satisfaction.</p>
+        </div></div></div>
+        <div class="col-md-6"><div class="card"><div class="card-body">
+          <h4 class="h5 card-title">Web Development — HTML, CSS &amp; Bootstrap</h4>
+          <p class="card-text">Designed and built this personal website, including a professional Bootstrap portion and a <a href="scratch.html">hand-coded from-scratch page</a> demonstrating lists, tables, forms, and custom CSS.</p>
+        </div></div></div>
+      </div>
+
+      <h3 class="h4 mt-5">Skills</h3>
+      <p>
+        <span class="badge badge-skill">Microsoft Excel</span>
+        <span class="badge badge-skill">Excel Solver</span>
+        <span class="badge badge-skill">Tableau</span>
+        <span class="badge badge-skill">Data Analysis</span>
+        <span class="badge badge-skill">Statistics</span>
+        <span class="badge badge-skill">HTML</span>
+        <span class="badge badge-skill">CSS</span>
+        <span class="badge badge-skill">Bootstrap</span>
+        <span class="badge badge-skill">Problem Solving</span>
+        <span class="badge badge-skill">Teamwork</span>
+        <span class="badge badge-skill">Working with Kids</span>
+        <span class="badge badge-skill">Customer Service</span>
+        <span class="badge badge-skill">Honest &amp; Hardworking</span>
+        <span class="badge badge-skill">Flexible &amp; Reliable</span>
+        <span class="badge badge-skill">Organized</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Explore This Site</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card"><div class="card-body">
+          <h3 class="h5 card-title">Tableau Dashboard</h3>
+          <p class="card-text">My interactive dashboard exploring LinkedIn job-posting data.</p>
+          <a href="tableau.html" class="btn btn-primary">View Dashboard</a>
+        </div></div></div>
+        <div class="col-md-4"><div class="card"><div class="card-body">
+          <h3 class="h5 card-title">From-Scratch Page</h3>
+          <p class="card-text">A hand-coded page about my favorite movies — no Bootstrap, just HTML and CSS.</p>
+          <a href="scratch.html" class="btn btn-primary">Visit Scratch Page</a>
+        </div></div></div>
+        <div class="col-md-4"><div class="card"><div class="card-body">
+          <h3 class="h5 card-title">Brigham Young University</h3>
+          <p class="card-text">Learn more about my university in Provo, Utah.</p>
+          <a href="https://www.byu.edu" target="_blank" rel="noopener" class="btn btn-primary">Visit BYU.edu</a>
+        </div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+      <span>&copy; 2026 Aaron Jones</span>
+      <span>
+        <a href="index.html">Home</a> ·
+        <a href="tableau.html">Tableau Dashboard</a> ·
+        <a href="scratch.html">Scratch Page</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
