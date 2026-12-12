@@ -5,144 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- From-scratch page: hand-written HTML/CSS only. No Bootstrap. -->
   <title>Aaron's Movie Corner | Scratch Page</title>
-  <style>
-    /* Custom background color and custom font colors (set by me) */
-    body {
-      background-color: #1b1f3b;
-      color: #f2ead8;
-      font-family: Georgia, "Times New Roman", serif; /* font-family #1 */
-      margin: 0;
-      line-height: 1.6;
-    }
-    h1 {
-      font-family: "Trebuchet MS", Verdana, sans-serif; /* font-family #2 */
-      color: #ffd166;
-      text-align: center;
-      margin: 0.4em 0 0.1em;
-    }
-    h2 {
-      font-family: "Courier New", Courier, monospace; /* font-family #3 */
-      color: #8ecae6;
-      border-bottom: 2px dashed #8ecae6;
-      padding-bottom: 4px;
-    }
-    .tagline {
-      font-family: "Comic Sans MS", "Segoe Print", cursive; /* font-family #4 */
-      color: #ffb4a2;
-      text-align: center;
-      font-size: 1.15em;
-      margin-top: 0;
-    }
-    a { color: #ffd166; }
-    a:hover { color: #ffffff; background-color: #0062b8; } /* hover effect */
-
-    /* Menu */
-    .menu {
-      background-color: #002e5d;
-      text-align: center;
-      padding: 12px;
-      position: sticky;
-      top: 0;
-    }
-    .menu a {
-      color: #ffffff;
-      text-decoration: none;
-      font-family: "Trebuchet MS", Verdana, sans-serif;
-      font-weight: bold;
-      margin: 0 16px;
-      padding: 6px 10px;
-      border-radius: 6px;
-    }
-    .menu a:hover { background-color: #ffd166; color: #1b1f3b; } /* menu hover effect */
-
-    .wrap { max-width: 860px; margin: 0 auto; padding: 10px 22px 40px; }
-
-    /* Positioned div containing a styled span */
-    .callout {
-      position: relative;
-      left: 24px;
-      background-color: #2a2f5c;
-      border-left: 6px solid #ffd166;
-      padding: 14px 18px;
-      margin: 22px 0;
-      width: 88%;
-    }
-    .callout .highlight {
-      background-color: #ffd166;
-      color: #1b1f3b;
-      font-weight: bold;
-      padding: 2px 7px;
-      border-radius: 4px;
-    }
-
-    img.poster {
-      display: block;
-      margin: 16px auto;
-      width: 220px;
-      border: 4px solid #ffd166;
-      border-radius: 10px;
-    }
-    .caption { text-align: center; color: #c9c3e8; font-style: italic; }
-
-    /* Table with a border, formatted by me */
-    table {
-      border: 3px solid #ffd166;
-      border-collapse: collapse;
-      width: 100%;
-      margin: 16px 0;
-      background-color: #23264a;
-    }
-    th {
-      border: 2px solid #ffd166;
-      background-color: #002e5d;
-      color: #ffffff;
-      font-family: "Trebuchet MS", Verdana, sans-serif;
-      padding: 10px;
-      text-align: left;
-    }
-    td {
-      border: 1px solid #8ecae6;
-      padding: 9px 10px;
-      color: #f2ead8;
-    }
-    tr:nth-child(even) td { background-color: #2a2f5c; }
-    tr:hover td { background-color: #3a3f78; } /* hover effect on table rows */
-
-    /* Form styling */
-    form {
-      background-color: #23264a;
-      border: 2px solid #8ecae6;
-      border-radius: 10px;
-      padding: 18px 20px;
-      margin: 16px 0;
-    }
-    label { display: block; margin: 10px 0 4px; color: #8ecae6; font-weight: bold; }
-    input[type="text"], select, textarea {
-      width: 96%;
-      padding: 9px;
-      border: 1px solid #8ecae6;
-      border-radius: 6px;
-      background-color: #ffffff;
-      color: #1b1f3b;
-      font-family: Georgia, serif;
-    }
-    input[type="submit"] {
-      margin-top: 14px;
-      background-color: #ffd166;
-      color: #1b1f3b;
-      border: none;
-      border-radius: 6px;
-      padding: 10px 22px;
-      font-weight: bold;
-      font-size: 1em;
-      cursor: pointer;
-    }
-    input[type="submit"]:hover { background-color: #ffffff; }
-
-    .video-box { text-align: center; margin: 18px 0; }
-    iframe { max-width: 100%; border: 4px solid #8ecae6; border-radius: 10px; }
-    footer { text-align: center; color: #c9c3e8; padding: 20px; }
-  </style>
+  <link rel="stylesheet" href="scratch.css">
 </head>
 <body id="top">
 
@@ -152,6 +15,8 @@
     <a href="#favorites">My Favorites</a>
     <a href="#ratings">Ratings Table</a>
     <a href="#trailer">Trailer</a>
+    <a href="#tableau">Tableau Graph</a>
+    <a href="app.html">AI Web App</a>
     <a href="#vote">Vote</a>
   </nav>
 
@@ -220,6 +85,17 @@
     <!-- Embedded YouTube video -->
     <div class="video-box">
       <iframe width="560" height="315" src="https://www.youtube.com/embed/YoHD9XEInc0" title="Inception — Official Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <h2 id="tableau">My Tableau Graph</h2>
+    <p>This graph is from my Tableau data visualization project, where I analyzed 6,328 LinkedIn job postings. It shows average compensation by job domain — Product Management came out on top.</p>
+    <img class="tableau-graph" src="tableau-graph.png" alt="Tableau graph: average compensation by job domain, highest is Product Management">
+    <p class="caption">Average compensation by job domain, from my Tableau project on LinkedIn job postings.</p>
+
+    <div class="app-box">
+      <h2 style="border:none; margin-top:0;">Try My AI Web App!</h2>
+      <p>I built a small web app with AI collaboration that helps you pick the perfect movie for movie night based on your mood, genre, and how much time you have.</p>
+      <a href="app.html">Open the Movie Night Picker</a>
     </div>
 
     <h2 id="vote">Vote for Movie Night</h2>
